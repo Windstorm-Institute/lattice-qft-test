@@ -10,6 +10,8 @@ Grant Lavell Whitmer III · Windstorm Labs, The Windstorm Institute · Fort Ann,
 
 **Zenodo:** [10.5281/zenodo.20057537](https://doi.org/10.5281/zenodo.20057537) · **Current version: v0.7** ([10.5281/zenodo.20057537](https://doi.org/10.5281/zenodo.20057537), May 2026)
 
+**Website article**: [windstorminstitute.org/articles/lattice-qft-test](https://windstorminstitute.org/articles/lattice-qft-test)
+
 **Supplement to:** [Paper 11 — Gravitational Entropy Escrow](https://github.com/Windstorm-Institute/gravitational-entropy-escrow) ([10.5281/zenodo.20031931](https://doi.org/10.5281/zenodo.20031931))
 
 ---
