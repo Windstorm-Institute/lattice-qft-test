@@ -23,8 +23,10 @@ sublinear decay tail; the previously-published v0.4/v0.5 figure of "ΔK ∝ L^{0
 corrected to a regime-dependent characterization, with the single-power-law exponent
 identified as a fitting artifact across a smooth crossover. The literal bipartition-entropy
 reading of the postulate is ruled out in both 1+1D and 3+1D; the modular-content
-interpretation is approximately correct in 1+1D within the small-d1 BW regime, with a
-calculable suppression factor as the remaining open question. A companion paper [11]
+interpretation yields a suggestive positive, approximately linear ΔK window in 1+1D at m=1,
+but this is not a linear-response recovery of the BW asymptote; the sign of ΔK in the
+linear-response regime (negative and d1-flat) and the origin of the ~1/30 prefactor remain
+open. A companion paper [11]
 reports that the 3+1D modular content does not recover the BW asymptote within the d1
 range the lattice can resolve, with ΔK peaked at d1 ≈ 2 and decaying as d1^{−2 to −3}
 for larger d1, indicating that BW recovery is dimension-dependent or, equivalently, that
@@ -704,9 +706,13 @@ An initial implementation produced relative-entropy violations of order 10⁴, i
 error in the Williamson decomposition; correction yielded order-unity values with positivity verified
 throughout. See Section IX.
 C. Result: right form, wrong magnitude
-The lattice measurement of ΔK confirms the BW structural form: ΔK is positive, grows with L, and is
-approximately linear in m for moderate values. This is the correct sign and the correct scaling direction
-predicted by the escrow postulate when reinterpreted as modular content. Two quantitative discrepancies
+At m=1, the lattice measurement of ΔK is positive, grows with d1, and is approximately
+linear in d1 over a small window — matching the shape (though not the magnitude) of the BW
+prediction. We stress that this positive window is a non-perturbative feature at m=1 and is
+not a linear-response result: in the linear-response regime (small m, where Eq. (17) is
+derivable) ΔK instead tracks the uniformly negative ΔS of Section IV and is negative with no
+d1 growth. The 'right sign' therefore holds only in the non-linear m=1 window, not in the
+regime where the BW comparison is strictly meaningful. Two quantitative discrepancies
 emerge.
 First, the L-scaling is not a single power law. The published v0.4 of this paper reported a singlepower-law fit ΔK ∝ L^{0.7±0.05} at (m=1, N=1000); a re-examination using sliding-window fits across
 the same data shows that this single exponent was an artifact of fitting across a smooth crossover. The
@@ -742,13 +748,19 @@ convention the magnitude suppression is on the order of 30× to 55× depending o
 is chosen. For most of the (L, m) grid at heavier mass the apparent ratio drops further (down to 10⁻⁶ in
 the heavy-mass / large-L regime), but this is largely because heavy mass takes the system outside the
 linear-response regime where the BW formula was derived; ΔK saturates rather than continuing to grow
-as 2π·m·d1. The clean BW comparison is at moderate mass (m ≲ 1) and moderate d1 (d1 ∈ [2, 8]), where
-the linear asymptote is recovered with a suppressed prefactor.
+as 2π·m·d1. The positive, approximately linear ΔK window appears at moderate mass (m ≈ 1)
+and moderate d1 (d1 ∈ [2, 8]); we emphasize that this m ≈ 1 window is itself outside strict
+linear response (S_rel ≳ ΔK there), so it should be read as an empirical lattice feature
+rather than a controlled recovery of the BW linear asymptote.
 D. Interpretation
-The modular Hamiltonian result in 1+1D is consistent with the BW asymptote at small d1, with a
-suppressed prefactor. Specifically, in the regime d1 ∈ [2, 6] at m = 1, the local exponent is +1.02±0.05
-(indistinguishable from the BW linear scaling ΔK ∝ d1) and the prefactor is approximately 0.030 of the
-literal BW value 2π·m·d1. The smooth crossover into a sublinear decay tail at d1 ≳ 8 reflects geometric
+The modular Hamiltonian result in 1+1D shows a positive, approximately linear ΔK window at m
+= 1: in d1 ∈ [2, 6] the local exponent is +1.02±0.05 (matching the shape of the BW linear
+scaling ΔK ∝ d1) with prefactor approximately 0.033 of the literal BW value 2π·m·d1. This
+window is not, however, a linear-response confirmation of BW: at m = 1 the relative entropy
+S_rel is comparable to or larger than ΔK, and in the linear-response regime (m ≲ 0.1) ΔK
+tracks the negative ΔS and shows no d1 growth (Section IV). The window is therefore reported
+as an empirical non-perturbative feature, not as a controlled recovery of Eq. (17). The
+smooth crossover into a sublinear decay tail at d1 ≳ 8 reflects geometric
 corrections to the BW half-space assumption: the lattice is not a true Rindler wedge, the boundary
 conditions are Dirichlet rather than free, and at d1 comparable to subsystem-A depth the half-space
 approximation breaks down. The decay tail is therefore consistent with a finite-size deformation of BW
@@ -761,8 +773,9 @@ The dimensional dependence of this result is investigated in a companion paper [
 the same Williamson-decomposition methodology to a 3+1D cubic lattice. The 3+1D result is
 qualitatively different from the 1+1D result reported here: the BW linear asymptote is not recovered
 within the d1 range the lattice can resolve, and ΔK is peaked at d1 ≈ 2 with a power-law decay ΔK ∝
-d1^{−2 to −3} for d1 ≥ 3. At matched mass m = 1 (within the linear-response regime where the BW
-comparison is strictly meaningful), the 3+1D peak ratio ΔK/(2π·m·d1) ≈ 0.0026 is approximately 14×
+d1^{−2 to −3} for d1 ≥ 3. At matched mass m = 1 (a non-perturbative operating point — note
+that m = 1 is outside the linear-response regime where Eq. (17) is strictly derivable), the
+3+1D peak ratio ΔK/(2π·m·d1) ≈ 0.0026 is approximately 14×
 smaller than the 1+1D peak ratio ≈ 0.037 reported in this paper, so 1+1D is closer to BW than 3+1D in
 both qualitative scaling and absolute prefactor. The companion paper notes that the rate of approach to the
 continuum BW asymptote may genuinely be slower in 3+1D (where the conformal-symmetry group of
@@ -894,9 +907,11 @@ under the Bisognano–Wichmann conjecture, shows a positive, approximately linea
 of the literal BW value. The published v0.4/v0.5 framing of "sublinear scaling at exponent 0.7" is here
 corrected to a regime-dependent characterization: the BW asymptote is recovered at small d1 with α ≈
 1.0, the local exponent decreases smoothly through intermediate values, and a single power-law fit
-averages across this crossover into the apparent 0.65–0.7 effective exponent. The 1+1D BW recovery is
-the closest-to-positive empirical evidence in the lattice tests, with the prefactor calculation as the sharpest
-open question (a candidate explanation in terms of UV/IR mismatch is discussed in Section VI.D). The
+averages across this crossover into the apparent 0.65–0.7 effective exponent. This
+positive-ΔK window is the closest-to-positive empirical evidence in the lattice tests, with
+both its sign reversal in linear response and the prefactor's origin as the sharpest open
+questions (a candidate explanation in terms of UV/IR mismatch is discussed in Section VI.D).
+The
 companion paper [11] reports that the analogous 3+1D test does not recover the BW asymptote within the
 d1 range the lattice can resolve, with a peak ratio at matched mass approximately 14× smaller than the
 1+1D peak ratio; whether 3+1D BW recovery can be achieved at much larger d1 inaccessible to the
@@ -909,10 +924,13 @@ horizon limit directly, or curved-spacetime regimes that go beyond the flat-spac
 here.
 The framework now lives as a sharper, narrower, and dimension-aware set of claims: horizon
 thermodynamics is its strongest empirical anchor; flat-space bipartition entanglement is ruled out as a
-literal identification in both 1+1D and 3+1D; modular Hamiltonian content approximately recovers the
-BW linear asymptote in 1+1D within a small-d1 window (with a 1/30 prefactor whose origin is an open
-theoretical question, plausibly attributable to UV/IR mismatch between the lattice-localized mass and the
-continuum BW formula); modular-content recovery is dimension-dependent within the lattice sizes
+literal identification in both 1+1D and 3+1D; modular Hamiltonian content shows a positive,
+approximately linear small-d1 window in 1+1D at m = 1 (prefactor ≈ 1/30) that resembles but
+does not controllably recover the BW linear asymptote — in linear response ΔK is negative
+and flat in d1 (its origin an open theoretical question, plausibly involving both the
+m-vs-ΔE normalization and a UV/IR mismatch between the lattice-localized mass and the
+continuum BW formula); modular-content recovery is dimension-dependent within the lattice
+sizes
 presently accessible, with 3+1D failing to recover BW at the d1 range probed in the companion paper
 [11]. Each of these is a bounded research direction with sharp positive-or-negative outcomes available
 from future tests, including 2+1D as a natural intermediate dimensional case and N ≳ 20 GPU runs in
@@ -926,7 +944,7 @@ length ξ ∼ 1/m ∼ 1 lattice spacing at m = 1) and the continuum BW formula (
 This paragraph identifies a sharp theoretical question (a first-principles calculation of the latticeregularized modular Hamiltonian) that would resolve the prefactor's origin. (ii) References to the
 companion paper [11] in the abstract, Section VI.D, Section VIII.B, and Section X have been updated for
 consistency with the companion paper's v0.2 framing, which compares 1+1D and 3+1D at matched mass
-m = 1 (within the linear-response regime where the BW comparison is strictly meaningful) rather than at
+m = 1 (a non-perturbative operating point outside strict linear response) rather than at
 mismatched masses. The corrected matched-mass comparison shows the 1+1D peak ratio is
 approximately 14× larger than the 3+1D peak ratio in absolute prefactor, in addition to showing different
 qualitative scaling. (iii) The description of the 3+1D companion paper's result has been nuanced from
